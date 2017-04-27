@@ -1,4 +1,4 @@
-## ## # # Project Description
+## Project Description
 ANPR MX is a simple Automatic Plate Recognition DLL for ordinary North American type plates. (It won't identify "European" type ones.)
 
 It uses OpenCV for image processing and is capable of analyzing images with a maximum resolution of 800x600 or lower. ( *.jpg / *.png) file formats allowed.
@@ -18,7 +18,7 @@ The library is simple and ready to be used on commercial or open source projects
 To make it easy for anyone to understand how the DLL works, I also provided an executable that shows its capabilities.
 You can also download a series of random car photos to test it. (See the "Downloads" section.)
 
-## ## IMPORTANT
+## IMPORTANT
 Please make sure you agree with the following licenses before you proceed to use this software:
 
 * * BSD (for OpenCV and ANPR MX)
@@ -26,10 +26,10 @@ Please make sure you agree with the following licenses before you proceed to use
 
 In case of doubts or comments, please feel free to contact me at jivanro@hotmail.com
 
-## ## Donate
+## Donate
 
 ANPRMX is a free open source project that is developed in personal time. 
-If you find it useful and want to show your support, ANY amount donated is deeply appreciated.
+If you find it useful and want to show your support, ANY amount donated is [deeply appreciated](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;hosted_button_id=YTJHTYGGVNPMQ) ![PayPal - The safer, easier way to donate online!](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)
 
 **Executable Example:**
 ![Executable image](https://github.com/jivanro/ANPRMX_ExtraFiles/blob/master/Home_Example_Screenshot.jpg)
